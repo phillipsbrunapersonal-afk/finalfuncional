@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buceo en Chile - Instructor PADI (Opción 2)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body { 
+      font-family: 'Poppins', sans-serif; 
+    }
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)), 
+              url('https://images.unsplash.com/photo-1577454849474-7f8aab3b5e43?q=80&w=2070&auto=format&fit=crop');
+      background-size: cover;
+      background-position: center;
+    }
+    .text-glow {
+        text-shadow: 0 0 8px rgba(8, 145, 178, 0.5);
+    }
+  </style>
+</head>
+<body class="bg-slate-900 text-slate-300">
+
+  <!-- Header -->
+  <header class="fixed top-0 left-0 w-full bg-slate-900/70 backdrop-blur-lg shadow-lg z-50">
+    <div class="max-w-6xl mx-auto flex justify-between items-center px-6 py-4">
+      <a href="#inicio" class="text-2xl font-extrabold text-cyan-400 text-glow">Buceo Chile</a>
+      <nav class="hidden md:flex space-x-6 font-semibold">
+        <a href="#cursos" class="text-slate-300 hover:text-cyan-400 transition">Cursos</a>
+        <a href="#sobre-mi" class="text-slate-300 hover:text-cyan-400 transition">Mi Historia</a>
+        <a href="#planificador" class="text-slate-300 hover:text-cyan-400 transition">Planifica tu Aventura</a>
+        <a href="#testimonios" class="text-slate-300 hover:text-cyan-400 transition">Testimonios</a>
+        <a href="#contacto" class="text-slate-300 hover:text-cyan-400 transition">Contacto</a>
+      </nav>
+      <button id="mobile-menu-btn" class="md:hidden text-slate-300"><i data-lucide="menu"></i></button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden px-6 py-4 bg-slate-800 shadow-lg">
+      <a href="#cursos" class="block py-2 hover:text-cyan-400">Cursos</a>
+      <a href="#sobre-mi" class="block py-2 hover:text-cyan-400">Mi Historia</a>
+      <a href="#planificador" class="block py-2 hover:text-cyan-400">Planifica tu Aventura</a>
+      <a href="#testimonios" class="block py-2 hover:text-cyan-400">Testimonios</a>
+      <a href="#contacto" class="block py-2 hover:text-cyan-400">Contacto</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="inicio" class="hero min-h-screen flex flex-col justify-center items-center text-center text-white px-6">
+    <h1 class="text-5xl md:text-7xl font-extrabold leading-tight text-glow">Descubre el Mundo Submarino de Chile</h1>
+    <p class="mt-6 text-lg md:text-2xl max-w-2xl text-slate-200">Vive la aventura del buceo con certificaciones PADI y experiencias únicas bajo el agua.</p>
+    <a href="#cursos" class="mt-8 bg-cyan-500 hover:bg-cyan-400 text-white py-3 px-8 rounded-full font-bold text-lg shadow-lg shadow-cyan-500/30 transition transform hover:scale-105">Explorar Cursos</a>
+  </section>
+
+  <!-- Cursos -->
+  <section id="cursos" class="py-20 bg-slate-800">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12 text-white">Cursos PADI</h2>
+      <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+        <!-- Curso 1 -->
+        <div class="bg-slate-900 rounded-xl overflow-hidden border border-slate-700 hover:border-cyan-500 transition-all duration-300 transform hover:-translate-y-2">
+          <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=2070&auto=format&fit=crop" alt="Buzo explorando un arrecife de coral" class="h-48 w-full object-cover">
+          <div class="p-6">
+            <h3 class="text-2xl font-bold text-cyan-400">Open Water Diver</h3>
+            <p class="mt-2 text-slate-400">Aprende las bases para ser buzo certificado y explorar el océano con seguridad.</p>
+            <a href="#contacto" class="mt-4 inline-block bg-cyan-600 hover:bg-cyan-500 text-white py-2 px-4 rounded-lg font-semibold">Consultar</a>
+          </div>
+        </div>
+        <!-- Curso 2 -->
+        <div class="bg-slate-900 rounded-xl overflow-hidden border border-slate-700 hover:border-cyan-500 transition-all duration-300 transform hover:-translate-y-2">
+          <img src="https://github.com/phillipsbrunapersonal-afk/instructor4/blob/main/imagenes/Gemini_Generated_Image_d32w6id32w6id32w.png?raw=true" alt="Buzos en una inmersión avanzada" class="h-48 w-full object-cover">
+          <div class="p-6">
+            <h3 class="text-2xl font-bold text-cyan-400">Advanced Open Water</h3>
+            <p class="mt-2 text-slate-400">Lleva tus habilidades al siguiente nivel con inmersiones de aventura.</p>
+            <a href="#contacto" class="mt-4 inline-block bg-cyan-600 hover:bg-cyan-500 text-white py-2 px-4 rounded-lg font-semibold">Consultar</a>
+          </div>
+        </div>
+        <!-- Curso 3 -->
+        <div class="bg-slate-900 rounded-xl overflow-hidden border border-slate-700 hover:border-cyan-500 transition-all duration-300 transform hover:-translate-y-2">
+          <img src="https://github.com/phillipsbrunapersonal-afk/instructor4/blob/main/Gemini_Generated_Image_2dob7q2dob7q2dob.png?raw=true" alt="Persona realizando un bautismo submarino" class="h-48 w-full object-cover">
+          <div class="p-6">
+            <h3 class="text-2xl font-bold text-cyan-400">Bautismo Submarino</h3>
+            <p class="mt-2 text-slate-400">Experimenta la magia de respirar bajo el agua por primera vez.</p>
+            <a href="#contacto" class="mt-4 inline-block bg-cyan-600 hover:bg-cyan-500 text-white py-2 px-4 rounded-lg font-semibold">Agendar</a>
+          </div>
+        </div>
+        <!-- Curso 4 -->
+        <div class="bg-slate-900 rounded-xl overflow-hidden border border-slate-700 hover:border-cyan-500 transition-all duration-300 transform hover:-translate-y-2">
+          <img src="https://github.com/phillipsbrunapersonal-afk/instructor4/blob/main/imagenes/Gemini_Generated_Image_ymg6cpymg6cpymg6.png?raw=true" alt="Buzo de rescate en entrenamiento" class="h-48 w-full object-cover">
+          <div class="p-6">
+            <h3 class="text-2xl font-bold text-cyan-400">Rescue Diver</h3>
+            <p class="mt-2 text-slate-400">Aprende a prevenir y gestionar emergencias en el agua.</p>
+            <a href="#contacto" class="mt-4 inline-block bg-cyan-600 hover:bg-cyan-500 text-white py-2 px-4 rounded-lg font-semibold">Consultar</a>
+          </div>
+        </div>
+        <!-- Curso 5 -->
+        <div class="bg-slate-900 rounded-xl overflow-hidden border border-slate-700 hover:border-cyan-500 transition-all duration-300 transform hover:-translate-y-2">
+          <img src="https://github.com/phillipsbrunapersonal-afk/instructor4/blob/main/imagenes/Gemini_Generated_Image_d32w6kd32w6kd32w.png?raw=true" alt="Divemaster profesional guiando una inmersión" class="h-48 w-full object-cover">
+          <div class="p-6">
+            <h3 class="text-2xl font-bold text-cyan-400">Divemaster</h3>
+            <p class="mt-2 text-slate-400">Tu primer paso hacia una carrera profesional en el buceo.</p>
+            <a href="#contacto" class="mt-4 inline-block bg-cyan-600 hover:bg-cyan-500 text-white py-2 px-4 rounded-lg font-semibold">Consultar</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre mí -->
+  <section id="sobre-mi" class="py-24 bg-slate-900">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <i data-lucide="anchor" class="text-cyan-400/50 mx-auto h-16 w-16 mb-6"></i>
+      <h2 class="text-4xl font-bold text-cyan-400 mb-6 text-glow">Mi Viaje Bajo las Olas</h2>
+      <div class="text-lg text-slate-300 leading-relaxed space-y-6 max-w-3xl mx-auto">
+          <p>
+            Todo cambió en Tailandia. No fue solo un viaje, fue el comienzo de mi verdadera vocación. Recuerdo la primera vez que respiré bajo el agua: un silencio mágico, roto solo por mis propias burbujas, y un mundo de colores y vida que superaba cualquier sueño. Esa sensación de ingravidez, de ser un visitante en un universo azul infinito, me atrapó para siempre.
+          </p>
+          <p>
+            Lo que empezó como una simple aventura se transformó en una pasión que redefinió mi vida. Ya no era suficiente con solo explorar; sentía una profunda necesidad de compartir esa magia, de proteger ese mundo y de guiar a otros en su descubrimiento.
+          </p>
+          <p>
+            Por eso, al volver a las aguas de Chile, me certifiqué como Instructor PADI. Hoy, mi misión no es solo enseñarte a usar un equipo; es abrirte la puerta a esa misma conexión, a ese respeto profundo y a esa emoción indescriptible que yo sentí, y que sigo sintiendo en cada inmersión. ¡Vamos a descubrirlo juntos!
+          </p>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Planificador de Aventura con IA -->
+  <section id="planificador" class="py-20 bg-slate-800">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-4 text-white">Planifica tu Aventura de Buceo</h2>
+      <p class="text-lg text-slate-400 mb-8">
+        ¿No sabes por dónde empezar? Describe tu experiencia e intereses y nuestra IA te recomendará el curso y los mejores lugares para bucear en Chile.
+      </p>
+      <div class="bg-slate-900 p-6 md:p-8 rounded-xl shadow-lg border border-slate-700">
+        <div class="grid md:grid-cols-2 gap-6 mb-6">
+          <div>
+            <label for="experienceLevel" class="block text-left font-semibold text-slate-300 mb-2">Mi Nivel de Experiencia</label>
+            <select id="experienceLevel" class="w-full p-3 rounded-lg bg-slate-800 border border-slate-600 text-white focus:ring-2 focus:ring-cyan-500 focus:border-cyan-500">
+              <option value="principiante">Principiante (sin experiencia)</option>
+              <option value="intermedio">Intermedio (algunas inmersiones)</option>
+              <option value="avanzado">Avanzado (buzo certificado)</option>
+            </select>
+          </div>
+          <div>
+            <label for="interests" class="block text-left font-semibold text-slate-300 mb-2">¿Qué te gustaría ver?</label>
+            <input type="text" id="interests" placeholder="Ej: lobos marinos, naufragios..." class="w-full p-3 rounded-lg bg-slate-800 border border-slate-600 text-white focus:ring-2 focus:ring-cyan-500 focus:border-cyan-500">
+          </div>
+        </div>
+        <p id="error-message" class="text-red-400 mb-4 hidden">Por favor, cuéntanos qué te gustaría ver.</p>
+        <button id="getRecommendationBtn" class="bg-cyan-600 hover:bg-cyan-500 text-white font-bold py-3 px-8 rounded-full shadow-lg shadow-cyan-500/30 transition transform hover:scale-105 inline-flex items-center space-x-2">
+          <span>✨ Obtener Recomendación</span>
+        </button>
+        
+        <div id="loadingSpinner" class="mt-8 hidden">
+          <svg class="animate-spin h-8 w-8 text-cyan-500 mx-auto" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+          </svg>
+          <p class="text-cyan-400 mt-2">Buscando las mejores opciones para ti...</p>
+        </div>
+
+        <div id="recommendationResult" class="mt-8 text-left bg-slate-800 p-6 rounded-lg border border-slate-700 hidden">
+          <p id="resultText" class="text-slate-300 whitespace-pre-wrap"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonios -->
+  <section id="testimonios" class="py-20 bg-slate-900">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-12 text-white">Lo que dicen mis alumnos</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-slate-800 p-6 rounded-xl border border-slate-700">
+          <p class="italic text-slate-400">“Hicimos el bautismo en familia y fue inolvidable. 100% recomendado.”</p>
+          <p class="mt-4 font-bold text-cyan-400">Familia González</p>
+        </div>
+        <div class="bg-slate-800 p-6 rounded-xl border border-slate-700">
+          <p class="italic text-slate-400">“El curso Open Water fue excelente. Profesionalismo y buena onda.”</p>
+          <p class="mt-4 font-bold text-cyan-400">Carla y Roberto</p>
+        </div>
+        <div class="bg-slate-800 p-6 rounded-xl border border-slate-700">
+          <p class="italic text-slate-400">“El Advanced me abrió un nuevo mundo. El buceo nocturno fue espectacular.”</p>
+          <p class="mt-4 font-bold text-cyan-400">Ricardo Pérez</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="py-20 bg-cyan-800/20">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-6 text-white">¡Hablemos!</h2>
+      <p class="mb-8 text-slate-300">¿Listo para tu próxima aventura submarina? Escríbeme y coordinamos.</p>
+      <a href="https://wa.me/56932730852" class="bg-white text-cyan-700 font-bold py-3 px-6 rounded-full shadow-lg hover:bg-slate-200 transition transform hover:scale-105">Contactar por WhatsApp</a>
+    </div>
+  </section>
+
+  <footer class="bg-slate-900 border-t border-slate-800 text-slate-500 py-6 text-center text-sm">
+    <p>&copy; 2025 Instructor PADI – Todos los derechos reservados.</p>
+  </footer>
+
+  <script type="module">
+    lucide.createIcons();
+    
+    const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+    const menuLinks = mobileMenu.querySelectorAll('a');
+
+    const toggleMenu = () => {
+      mobileMenu.classList.toggle("hidden");
+    };
+
+    mobileMenuBtn.addEventListener("click", toggleMenu);
+
+    menuLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        if (!mobileMenu.classList.contains('hidden')) {
+          toggleMenu();
+        }
+      });
+    });
+
+    // --- Gemini API Feature ---
+    const getRecommendationBtn = document.getElementById('getRecommendationBtn');
+    const recommendationResult = document.getElementById('recommendationResult');
+    const resultText = document.getElementById('resultText');
+    const loadingSpinner = document.getElementById('loadingSpinner');
+    const errorMessage = document.getElementById('error-message');
+
+    getRecommendationBtn.addEventListener('click', async () => {
+        const experienceLevel = document.getElementById('experienceLevel').value;
+        const interests = document.getElementById('interests').value;
+
+        if (!interests.trim()) {
+            errorMessage.classList.remove('hidden');
+            return;
+        }
+        
+        errorMessage.classList.add('hidden');
+        loadingSpinner.classList.remove('hidden');
+        recommendationResult.classList.add('hidden');
+        getRecommendationBtn.disabled = true;
+        getRecommendationBtn.classList.add('opacity-50', 'cursor-not-allowed');
+
+        const apiKey = "AIzaSyBpCX1I8KYGLB9yEsfHTxJIV5NIIBgF_zI"; 
+        const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${apiKey}`;
+
+        const systemPrompt = `
+            Actúa como un instructor de buceo PADI experto, amigable y entusiasta en Chile. Tu nombre es Phillips.
+            Un buceador potencial te ha dado su nivel de experiencia y sus intereses.
+            Tu tarea es:
+            1.  Recomendar UNO de los siguientes cursos PADI que sea el más adecuado para ellos: Open Water Diver, Advanced Open Water, Bautismo Submarino, Rescue Diver, Divemaster. Si son principiantes sin experiencia, recomienda "Bautismo Submarino" para una primera experiencia o "Open Water Diver" para la certificación completa.
+            2.  Sugerir 2-3 lugares de buceo específicos y reales en Chile que coincidan con sus intereses.
+            3.  Para cada lugar, describe brevemente la vida marina o las atracciones que se pueden encontrar (ej: lobos marinos, bosques de kelp, naufragios, etc.).
+            4.  Mantén la respuesta concisa (máximo 150 palabras), motivadora y con un tono personal.
+            5.  Termina con una llamada a la acción para contactarte por WhatsApp.
+            Formatea la respuesta con un título en negrita para la recomendación del curso y un título en negrita para los lugares de buceo. Usa listas con viñetas para los lugares.
+        `;
+
+        const userQuery = `Mi nivel es ${experienceLevel} y me interesa ver ${interests}.`;
+
+        const payload = {
+            contents: [{ parts: [{ text: userQuery }] }],
+            systemInstruction: { parts: [{ text: systemPrompt }] },
+        };
+
+        try {
+            const response = await fetch(apiUrl, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+            });
+
+            if (!response.ok) {
+                throw new Error(`API Error: ${response.statusText}`);
+            }
+
+            const result = await response.json();
+            const candidate = result.candidates?.[0];
+
+            if (candidate && candidate.content?.parts?.[0]?.text) {
+                const text = candidate.content.parts[0].text;
+                resultText.innerText = text;
+                recommendationResult.classList.remove('hidden');
+            } else {
+                resultText.innerText = 'Lo siento, no pude generar una recomendación. Por favor, intenta de nuevo.';
+                recommendationResult.classList.remove('hidden');
+            }
+
+        } catch (error) {
+            console.error('Error fetching Gemini API:', error);
+            resultText.innerText = 'Ocurrió un error al conectar con el servicio de recomendaciones. Por favor, contáctame directamente por WhatsApp.';
+            recommendationResult.classList.remove('hidden');
+        } finally {
+            loadingSpinner.classList.add('hidden');
+            getRecommendationBtn.disabled = false;
+            getRecommendationBtn.classList.remove('opacity-50', 'cursor-not-allowed');
+        }
+    });
+  </script>
+</body>
+</html>
+
